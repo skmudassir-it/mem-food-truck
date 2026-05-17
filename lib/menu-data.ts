@@ -43,6 +43,7 @@ export const menuCategories: MenuCategory[] = [
         id: "coke",
         name: "Coke",
         description: "Classic ice-cold Coca-Cola",
+        image: "/images/coke.png",
         variants: [
           { label: "Med", price: "$1" },
           { label: "Large", price: "$2" },
@@ -52,6 +53,7 @@ export const menuCategories: MenuCategory[] = [
         id: "sprite",
         name: "Sprite",
         description: "Crisp lemon-lime refreshment",
+        image: "/images/sprite.png",
         variants: [
           { label: "Med", price: "$1" },
           { label: "Large", price: "$2" },
@@ -61,6 +63,7 @@ export const menuCategories: MenuCategory[] = [
         id: "drpepper",
         name: "Dr Pepper",
         description: "The unique 23-flavor blend",
+        image: "/images/drpepper.png",
         variants: [
           { label: "Med", price: "$1" },
           { label: "Large", price: "$2" },
